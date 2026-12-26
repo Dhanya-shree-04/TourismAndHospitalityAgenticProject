@@ -1,0 +1,448 @@
+{
+  "status": "success",
+  "message": "Travel planning request reached the backend successfully.",
+  "trip_data": {
+    "from_location": "Bengaluru",
+    "destination": "Goa",
+    "travel_date": "2026-11-15",
+    "duration": 5,
+    "number_of_travelers": 2,
+    "budget": "30000",
+    "preferences": "Relaxing",
+    "transport_preference": "train",
+    "hotel_preference": "comfortable",
+    "trip_type": "family",
+    "special_requirements": "Vegetarian meals"
+  },
+  "coordinator_result": {
+    "trip_details": {
+      "from_location": "Bengaluru",
+      "destination": "Goa",
+      "travel_date": "2026-11-15",
+      "duration": 5,
+      "number_of_travelers": 2,
+      "budget": "30000",
+      "preferences": "Relaxing",
+      "transport_preference": "train",
+      "hotel_preference": "comfortable",
+      "trip_type": "family",
+      "special_requirements": "Vegetarian meals"
+    },
+    "destination": {
+      "destination": "Goa",
+      "tourist_attractions": [],
+      "activities": [],
+      "opening_hours": [],
+      "local_recommendations": [],
+      "best_places": [],
+      "hidden_gems": [],
+      "nature_spots": [],
+      "temples_historical": [],
+      "famous_food": [],
+      "shopping_places": [],
+      "photo_spots": [],
+      "local_events": []
+    },
+    "weather": {
+      "city": "Goa",
+      "country": "PH",
+      "coordinates": {
+        "latitude": 13.6973443,
+        "longitude": 123.4885073
+      },
+      "current": {
+        "temperature": 30.11,
+        "humidity": 70,
+        "weather_condition": "moderate rain",
+        "wind_speed": 0.8
+      },
+      "forecast": [
+        {
+          "date_time": "2026-09-26 06:00:00",
+          "temperature": 32,
+          "weather_condition": "moderate rain",
+          "rain_probability": 100
+        },
+        {
+          "date_time": "2026-09-26 09:00:00",
+          "temperature": 29.15,
+          "weather_condition": "light rain",
+          "rain_probability": 100
+        },
+        {
+          "date_time": "2026-09-26 12:00:00",
+          "temperature": 25.95,
+          "weather_condition": "few clouds",
+          "rain_probability": 78
+        },
+        {
+          "date_time": "2026-09-26 15:00:00",
+          "temperature": 24.98,
+          "weather_condition": "few clouds",
+          "rain_probability": 0
+        },
+        {
+          "date_time": "2026-09-26 18:00:00",
+          "temperature": 24.1,
+          "weather_condition": "scattered clouds",
+          "rain_probability": 0
+        },
+        {
+          "date_time": "2026-09-26 21:00:00",
+          "temperature": 23.34,
+          "weather_condition": "scattered clouds",
+          "rain_probability": 0
+        },
+        {
+          "date_time": "2026-09-27 00:00:00",
+          "temperature": 31.25,
+          "weather_condition": "scattered clouds",
+          "rain_probability": 0
+        },
+        {
+          "date_time": "2026-09-27 03:00:00",
+          "temperature": 34.38,
+          "weather_condition": "few clouds",
+          "rain_probability": 0
+        },
+        {
+          "date_time": "2026-09-27 06:00:00",
+          "temperature": 31.23,
+          "weather_condition": "broken clouds",
+          "rain_probability": 0
+        },
+        {
+          "date_time": "2026-09-27 09:00:00",
+          "temperature": 26.34,
+          "weather_condition": "light rain",
+          "rain_probability": 100
+        },
+        {
+          "date_time": "2026-09-27 12:00:00",
+          "temperature": 26.87,
+          "weather_condition": "light rain",
+          "rain_probability": 85
+        },
+        {
+          "date_time": "2026-09-27 15:00:00",
+          "temperature": 25.41,
+          "weather_condition": "broken clouds",
+          "rain_probability": 0
+        },
+        {
+          "date_time": "2026-09-27 18:00:00",
+          "temperature": 24.76,
+          "weather_condition": "scattered clouds",
+          "rain_probability": 0
+        },
+        {
+          "date_time": "2026-09-27 21:00:00",
+          "temperature": 23.75,
+          "weather_condition": "overcast clouds",
+          "rain_probability": 0
+        },
+        {
+          "date_time": "2026-09-28 00:00:00",
+          "temperature": 28.06,
+          "weather_condition": "light rain",
+          "rain_probability": 26
+        },
+        {
+          "date_time": "2026-09-28 03:00:00",
+          "temperature": 30.84,
+          "weather_condition": "light rain",
+          "rain_probability": 65
+        },
+        {
+          "date_time": "2026-09-28 06:00:00",
+          "temperature": 29.31,
+          "weather_condition": "light rain",
+          "rain_probability": 95
+        },
+        {
+          "date_time": "2026-09-28 09:00:00",
+          "temperature": 27.04,
+          "weather_condition": "light rain",
+          "rain_probability": 100
+        },
+        {
+          "date_time": "2026-09-28 12:00:00",
+          "temperature": 24.9,
+          "weather_condition": "light rain",
+          "rain_probability": 100
+        },
+        {
+          "date_time": "2026-09-28 15:00:00",
+          "temperature": 24.63,
+          "weather_condition": "few clouds",
+          "rain_probability": 0
+        },
+        {
+          "date_time": "2026-09-28 18:00:00",
+          "temperature": 24.08,
+          "weather_condition": "light rain",
+          "rain_probability": 23
+        },
+        {
+          "date_time": "2026-09-28 21:00:00",
+          "temperature": 23.67,
+          "weather_condition": "light rain",
+          "rain_probability": 92
+        },
+        {
+          "date_time": "2026-09-29 00:00:00",
+          "temperature": 27.41,
+          "weather_condition": "light rain",
+          "rain_probability": 83
+        },
+        {
+          "date_time": "2026-09-29 03:00:00",
+          "temperature": 28.98,
+          "weather_condition": "light rain",
+          "rain_probability": 100
+        },
+        {
+          "date_time": "2026-09-29 06:00:00",
+          "temperature": 29,
+          "weather_condition": "moderate rain",
+          "rain_probability": 100
+        },
+        {
+          "date_time": "2026-09-29 09:00:00",
+          "temperature": 26.86,
+          "weather_condition": "light rain",
+          "rain_probability": 100
+        },
+        {
+          "date_time": "2026-09-29 12:00:00",
+          "temperature": 24.59,
+          "weather_condition": "broken clouds",
+          "rain_probability": 79
+        },
+        {
+          "date_time": "2026-09-29 15:00:00",
+          "temperature": 24.04,
+          "weather_condition": "light rain",
+          "rain_probability": 33
+        },
+        {
+          "date_time": "2026-09-29 18:00:00",
+          "temperature": 23.74,
+          "weather_condition": "overcast clouds",
+          "rain_probability": 26
+        },
+        {
+          "date_time": "2026-09-29 21:00:00",
+          "temperature": 23.37,
+          "weather_condition": "overcast clouds",
+          "rain_probability": 0
+        },
+        {
+          "date_time": "2026-09-30 00:00:00",
+          "temperature": 26.86,
+          "weather_condition": "overcast clouds",
+          "rain_probability": 0
+        },
+        {
+          "date_time": "2026-09-30 03:00:00",
+          "temperature": 31.73,
+          "weather_condition": "overcast clouds",
+          "rain_probability": 0
+        },
+        {
+          "date_time": "2026-09-30 06:00:00",
+          "temperature": 28.3,
+          "weather_condition": "light rain",
+          "rain_probability": 80
+        },
+        {
+          "date_time": "2026-09-30 09:00:00",
+          "temperature": 27.1,
+          "weather_condition": "light rain",
+          "rain_probability": 100
+        },
+        {
+          "date_time": "2026-09-30 12:00:00",
+          "temperature": 24.7,
+          "weather_condition": "light rain",
+          "rain_probability": 100
+        },
+        {
+          "date_time": "2026-09-30 15:00:00",
+          "temperature": 24.4,
+          "weather_condition": "broken clouds",
+          "rain_probability": 4
+        },
+        {
+          "date_time": "2026-09-30 18:00:00",
+          "temperature": 23.83,
+          "weather_condition": "broken clouds",
+          "rain_probability": 1
+        },
+        {
+          "date_time": "2026-09-30 21:00:00",
+          "temperature": 23.55,
+          "weather_condition": "scattered clouds",
+          "rain_probability": 0
+        },
+        {
+          "date_time": "2026-10-01 00:00:00",
+          "temperature": 27.08,
+          "weather_condition": "scattered clouds",
+          "rain_probability": 0
+        },
+        {
+          "date_time": "2026-10-01 03:00:00",
+          "temperature": 31.41,
+          "weather_condition": "light rain",
+          "rain_probability": 30
+        }
+      ],
+      "alerts": []
+    },
+    "traffic_route": null,
+    "hotel": {
+      "destination": "Goa",
+      "hotel_preference": "comfortable",
+      "hotels": [],
+      "error": "No hotel options found."
+    },
+    "transport": {
+      "start": "Bengaluru",
+      "destination": "Goa",
+      "travel_date": "2026-11-15",
+      "number_of_travelers": 2,
+      "transport_preference": "Train",
+      "options": [
+        {
+          "transport_type": "Train",
+          "name": "Intercity Express",
+          "from": "Bengaluru",
+          "to": "Goa",
+          "travel_date": "2026-11-15",
+          "departure": "06:00 AM",
+          "arrival": "01:00 PM",
+          "price": 650,
+          "seats": 45,
+          "duration": "7 hours",
+          "sufficient_seats": true
+        },
+        {
+          "transport_type": "Train",
+          "name": "Superfast Express",
+          "from": "Bengaluru",
+          "to": "Goa",
+          "travel_date": "2026-11-15",
+          "departure": "08:30 AM",
+          "arrival": "03:00 PM",
+          "price": 780,
+          "seats": 31,
+          "duration": "6 hours 30 minutes",
+          "sufficient_seats": true
+        },
+        {
+          "transport_type": "Train",
+          "name": "Chennai Express",
+          "from": "Bengaluru",
+          "to": "Goa",
+          "travel_date": "2026-11-15",
+          "departure": "10:00 PM",
+          "arrival": "05:30 AM",
+          "price": 900,
+          "seats": 18,
+          "duration": "7 hours 30 minutes",
+          "sufficient_seats": true
+        }
+      ]
+    },
+    "errors": [
+      "Route & Traffic Agent error: 400 Client Error: Bad Request for url: https://api.tomtom.com/routing/1/calculateRoute/12.9767463,77.5752782:13.696702,123.4860482/json?key=cMGv1vtprLkhh1Ar51BJRgMJoKfyaKFg&traffic=true&maxAlternatives=2&routeRepresentation=polyline"
+    ],
+    "executed_tasks": [
+      "destination",
+      "weather",
+      "hotel",
+      "transport"
+    ],
+    "replanning": {
+      "mode": false,
+      "requested_tasks": [],
+      "executed_tasks": [
+        "destination",
+        "weather",
+        "hotel",
+        "transport"
+      ]
+    }
+  },
+  "planner_result": {
+    "summary": "Family trip from Bengaluru to Goa on 2026-11-15 for 5 days.",
+    "trip_details": {
+      "from_location": "Bengaluru",
+      "destination": "Goa",
+      "travel_date": "2026-11-15",
+      "duration": 5,
+      "number_of_travelers": 2,
+      "budget": "30000",
+      "preferences": "Relaxing",
+      "transport_preference": "train",
+      "hotel_preference": "comfortable",
+      "trip_type": "family",
+      "special_requirements": "Vegetarian meals"
+    },
+    "plans": [
+      {
+        "plan_name": "Comfort Plan",
+        "description": "Balanced Goa trip with a comfortable stay and smooth travel.",
+        "transport": "Superfast Express travel with flexible timings",
+        "hotel": "Comfortable stay in Goa",
+        "estimated_budget": "₹27,000",
+        "itinerary": [
+          "Day 1: Arrival and Goa exploration",
+          "Day 2: Local sightseeing and food experience",
+          "Day 3: Relaxation and departure planning",
+          "Day 4: Flexible local activity",
+          "Day 5: Flexible local activity"
+        ]
+      },
+      {
+        "plan_name": "Premium Plan",
+        "description": "More comfort and convenience for a premium Goa experience.",
+        "transport": "Chennai Express with premium seating",
+        "hotel": "Premium stay in Goa",
+        "estimated_budget": "₹33,000",
+        "itinerary": [
+          "Day 1: Arrival and Goa exploration",
+          "Day 2: Local sightseeing and food experience",
+          "Day 3: Relaxation and departure planning",
+          "Day 4: Flexible local activity",
+          "Day 5: Flexible local activity"
+        ]
+      },
+      {
+        "plan_name": "Budget Plan",
+        "description": "Value-focused Goa plan with practical stays and transport.",
+        "transport": "Intercity Express with low-cost travel",
+        "hotel": "Budget stay in Goa",
+        "estimated_budget": "₹22,500",
+        "itinerary": [
+          "Day 1: Arrival and Goa exploration",
+          "Day 2: Local sightseeing and food experience",
+          "Day 3: Relaxation and departure planning",
+          "Day 4: Flexible local activity",
+          "Day 5: Flexible local activity"
+        ]
+      }
+    ]
+  },
+  "validation_result": {
+    "status": "partial",
+    "message": "Plan validation did not complete because specialist data was incomplete.",
+    "errors": [
+      "Route & Traffic Agent error: 400 Client Error: Bad Request for url: https://api.tomtom.com/routing/1/calculateRoute/12.9767463,77.5752782:13.696702,123.4860482/json?key=cMGv1vtprLkhh1Ar51BJRgMJoKfyaKFg&traffic=true&maxAlternatives=2&routeRepresentation=polyline"
+    ]
+  },
+  "errors": [
+    "Route & Traffic Agent error: 400 Client Error: Bad Request for url: https://api.tomtom.com/routing/1/calculateRoute/12.9767463,77.5752782:13.696702,123.4860482/json?key=cMGv1vtprLkhh1Ar51BJRgMJoKfyaKFg&traffic=true&maxAlternatives=2&routeRepresentation=polyline"
+  ]
+}

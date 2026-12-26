@@ -1,0 +1,28 @@
+{
+  "EMG-EB7677": {
+    "emergency_type": "Medical Emergency",
+    "destination": "chennai",
+    "travelers": "3",
+    "emergency_message": "Medical emergency: immediate assistance required.",
+    "emergency_id": "EMG-EB7677",
+    "emergency_contacts": {
+      "112": "Emergency",
+      "108": "Ambulance",
+      "101": "Fire"
+    },
+    "qr_code": "emergency_cards/EMG-EB7677.png"
+  },
+  "EMG-3E1F08": {
+    "emergency_type": "Police Emergency",
+    "destination": "chennai",
+    "travelers": "4",
+    "emergency_message": "Police emergency in Chennai for 4 travelers. Immediate assistance required.",
+    "emergency_id": "EMG-3E1F08",
+    "emergency_contacts": {
+      "112": "Emergency",
+      "108": "Ambulance",
+      "101": "Fire"
+    },
+    "qr_code": "emergency_cards/EMG-3E1F08.png"
+  }
+}
